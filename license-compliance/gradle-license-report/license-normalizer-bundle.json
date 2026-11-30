@@ -310,6 +310,10 @@
     },
     {
       "bundleName": "apache2",
+      "licenseNamePattern": "^Apache 2\\.0;link=\"http://www\\.apache\\.org/licenses/LICENSE-2\\.0\\.txt\"$"
+    },
+    {
+      "bundleName": "apache2",
       "licenseUrlPattern": "^https://www\\.apache\\.org/licenses/LICENSE-2\\.0(.html|.txt)?$"
     },
     {
